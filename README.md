@@ -1,232 +1,116 @@
 # Madhav G
 
-### Cloud & DevOps Engineer | AWS | Terraform | Kubernetes | Python
+**Cloud & DevOps Engineer | AWS | Terraform | Python**
 
-Final-year Computer Science Engineering student focused on **Cloud Engineering, DevOps, Infrastructure as Code, and software engineering fundamentals**.
+Computer Science and Engineering student focused on cloud infrastructure, DevOps automation, Infrastructure as Code, and AI-powered applications.
 
-I build hands-on cloud projects to understand how systems are designed, deployed, monitored, and automated. My interests extend to distributed systems, cloud-native infrastructure, and Generative AI applications.
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/madhavg8686](https://github.com/madhavg8686)">\<img src="[https://img.shields.io/badge/GitHub-madhavg8686-181717?style=flat&logo=github](https://img.shields.io/badge/GitHub-madhavg8686-181717?style=flat\&logo=github)" />\</a>
-&#x20; \<a href="[https://madhavgportfolio.vercel.app/](https://madhavgportfolio.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-Visit-blue?style=flat](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat)" />\</a>
-\</p>
+[GitHub](https://github.com/madhavg8686) · [Portfolio](https://madhavgportfolio.vercel.app/)
 
 ---
 
 ## About Me
 
-- B.E. Computer Science Engineering — SVCE, 2023–2027
-- Focused on Cloud Engineering and DevOps
-- AWS Certified Solutions Architect – Associate
-- AWS Certified Cloud Practitioner
-- HashiCorp Certified: Terraform Associate
-- Building cloud infrastructure using AWS and Terraform
-- Exploring Kubernetes and container orchestration
-- Working with Docker, Git, and CI/CD
-- Practicing Data Structures & Algorithms in Python
-- Exploring Generative AI, RAG, and AI applications
-- Interested in cloud architecture, automation, reliability, and scalability
-- Open to Cloud Engineering and DevOps opportunities
+- B.E. Computer Science and Engineering student at Sri Venkateswara College of Engineering (2023–2027).
+- Interested in designing and automating scalable, reliable cloud infrastructure.
+- Hands-on experience building projects with AWS, Terraform, Python, and Docker.
+- Exploring Retrieval-Augmented Generation (RAG), embeddings, and local LLM applications.
+- Currently strengthening problem-solving and Data Structures and Algorithms using Python.
 
----
-
-## Technical Skills
-
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=FF9900)" />
-&#x20; \<img src="[https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge\&logo=terraform\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-\</p>
-
-| Category                | Technologies                                                                             |
-| ----------------------- | ---------------------------------------------------------------------------------------- |
-| Cloud                   | AWS – EC2, S3, Lambda, CloudFront, Route 53, RDS, CloudWatch, API Gateway, IAM, SQS, SNS |
-| Infrastructure & DevOps | Terraform, Kubernetes, Docker, Git, GitHub Actions, CI/CD                                |
-| Programming             | Python, SQL                                                                              |
-| Data & Machine Learning | Scikit-learn, Pandas, NumPy, Machine Learning                                            |
-| Generative AI           | LLMs, Embeddings, FAISS, RAG, LangChain, Ollama                                          |
-
----
-
-## Engineering Projects
+## Tech Stack
 
 ### Cloud and Infrastructure
 
-#### Doctor for Route 53
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws,terraform](https://skillicons.dev/icons?i=aws,terraform)" alt="AWS and Terraform" /> \</p>
 
-`AWS Route 53` `CloudWatch` `SNS`
+### DevOps and Automation
 
-Built a monitoring and notification system around Route 53 health checks, incorporating failure detection, CloudWatch alarms, and SNS notifications.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,github,githubactions,git](https://skillicons.dev/icons?i=docker,kubernetes,github,githubactions,git)" alt="Docker, Kubernetes, GitHub, GitHub Actions and Git" /> \</p>
 
-**Key areas:** Route 53 health checks, CloudWatch alarms, SNS notifications, failure detection, monitoring, and AWS reliability concepts.
+### Programming and Data
 
-[View Repository](https://github.com/madhavg8686/Doctor_for_Route_53)
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" alt="Python and MySQL" /> \</p>
 
----
+### Data Science and Machine Learning
 
-#### AWS Lambda Safe Deployment
+\<p align="left">   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn" /> \</p>
 
-`AWS Lambda` `API Gateway` `Lambda Versions` `Lambda Aliases`
+### Generative AI and RAG
 
-Built an experimental deployment setup to understand safer application releases using AWS Lambda traffic shifting, gradually routing traffic between versions instead of performing an all-at-once replacement.
-
-**Key areas:** Lambda versions and aliases, weighted traffic routing, canary deployments, blue-green deployment concepts, and API Gateway integration.
-
----
-
-#### Terraform Remote Backend
-
-`Terraform` `AWS S3`
-
-Built a Terraform infrastructure project focused on managing Terraform state using an S3 remote backend.
-
-**Key areas:** Terraform state management, remote state configuration, S3 backend, Infrastructure as Code, and reproducible infrastructure.
-
----
-
-#### Cloud Data Processing Pipeline
-
-`Amazon S3` `AWS Lambda` `AWS Glue` `QuickSight`
-
-Built an event-driven data processing workflow that moves raw data through serverless processing and transformation before making it available for analytics.
-
-```text
-Raw Data
-   |
-   v
-Amazon S3
-   |
-   v
-AWS Lambda
-   |
-   v
-AWS Glue
-   |
-   v
-Processed Data
-   |
-   v
-Amazon QuickSight
-```
-
-**Key areas:** S3-based storage, serverless processing, ETL workflows, AWS Glue, IAM permissions, data transformation, and cloud analytics.
-
----
-
-### Machine Learning
-
-\<details> \<summary>\<b>Employee Attrition Prediction\</b>\</summary>
-
-`Python` `Scikit-learn` `Random Forest`
-
-An exploratory project using the IBM HR Analytics dataset to predict employee attrition, providing practical exposure to a basic machine learning workflow.
-
-**Concepts:** Data preprocessing, classification, Random Forest, and model evaluation.
-
-\</details>
-
----
-
-## Data Structures and Algorithms
-
-DSA is an active part of my software engineering preparation. I focus on recognizing problem-solving patterns, reasoning about complexity, and developing solutions independently.
-
-**Primary Language:** Python
-
-**Topics:** Arrays and Hashing, Two Pointers, Sliding Window, Stack, Binary Search, Linked Lists, Trees, Graphs, Heap and Priority Queue, Intervals, Recursion, Backtracking, and Dynamic Programming.
-
-**Problem-Solving Workflow**
-
-```text
-Understand the Problem
-        |
-Identify the Pattern
-        |
-Develop a Solution
-        |
-Implement in Python
-        |
-Analyze Time and Space Complexity
-        |
-Review and Improve
-```
-
-[GitHub – DSA Practice](https://github.com/madhavg8686)
-
-*This represents ongoing preparation rather than a claim of mastery. I use structured problem-solving to progressively improve my interview readiness.*
-
----
-
-## Currently Exploring: Generative AI
-
-Expanding my engineering foundation into Generative AI, with an interest in building practical AI-powered applications.
-
-**Areas of exploration:**
-
-- Large Language Models
-- Embeddings and Vector Databases
-- Retrieval-Augmented Generation
-- LangChain and Prompt Engineering
-- Document Processing and Semantic Search
-- AI Agents and Tool Calling
-- Deploying AI applications on cloud infrastructure
-
-My goal is to combine these capabilities with my cloud background to build practical, deployable AI systems.
-
----
-
-## Areas of Interest
-
-Cloud Architecture · Infrastructure as Code · DevOps and Automation · Kubernetes · High Availability · Fault Tolerance · Scalability · Cloud Security · Monitoring and Observability · Cost Optimization · Serverless Architecture · Event-Driven Systems · AI-powered Cloud Applications
-
----
+\<p align="left">   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" alt="LangChain" />   \<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)" alt="Ollama" />   \<img src="[https://img.shields.io/badge/FAISS-00599C?style=for-the-badge&logo=meta&logoColor=white](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge\&logo=meta\&logoColor=white)" alt="FAISS" />   \<img src="[https://img.shields.io/badge/RAG-4B5563?style=for-the-badge](https://img.shields.io/badge/RAG-4B5563?style=for-the-badge)" alt="Retrieval Augmented Generation" /> \</p>
 
 ## Certifications
 
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner
 - HashiCorp Certified: Terraform Associate
-- Google Cloud Computing Foundations — NPTEL
+- Google Cloud Computing Foundations – NPTEL
 
----
+## Engineering Projects
 
-## Engineering Direction
+### Doctor for Route 53
 
-```text
-Software Engineering Fundamentals
-              +
-       Cloud Engineering
-              +
-      Infrastructure as Code
-              +
-             DevOps
-              +
-       AI Applications
-              |
-              v
-      Cloud-based AI Systems
-```
+A cloud monitoring and alerting project that uses Route 53 health checks, CloudWatch alarms, and SNS notifications to detect endpoint failures and notify stakeholders.
 
-My current focus is on strengthening engineering fundamentals, developing practical cloud-native skills, and building increasingly realistic infrastructure and software projects.
+**Technologies:** AWS Route 53, CloudWatch, SNS
 
----
+[View Repository](https://github.com/madhavg8686/Doctor_for_Route_53)
+
+### AWS Lambda Safe Deployment
+
+Implemented a deployment approach using Lambda versions and aliases to explore controlled traffic shifting, canary releases, and safer application deployments.
+
+**Technologies:** AWS Lambda, API Gateway
+
+### Terraform Remote Backend
+
+Configured remote Terraform state storage using Amazon S3, focusing on infrastructure state management and repeatable deployments.
+
+**Technologies:** Terraform, AWS S3
+
+### Cloud Data Processing Pipeline
+
+Built a data processing workflow using S3, Lambda, and AWS Glue to process and store data for visualization and analysis.
+
+**Technologies:** AWS S3, Lambda, Glue, QuickSight
+
+### AWS SAA RAG Study Assistant
+
+Developed a document-based question-answering application that retrieves relevant content from AWS Solutions Architect study material and generates context-grounded responses using a locally running language model.
+
+**Technologies:** Python, FAISS, Embeddings, RAG, Ollama
+
+### Employee Attrition Prediction
+
+Developed a machine learning model using the IBM HR Analytics dataset to explore employee attrition patterns and build a classification model.
+
+**Technologies:** Python, Pandas, Scikit-learn, Random Forest
+
+## Areas of Interest
+
+- Cloud Architecture and Infrastructure Automation
+- DevOps and CI/CD
+- Infrastructure as Code
+- Kubernetes and Containerization
+- High Availability and Fault Tolerance
+- Cloud Monitoring and Observability
+- Serverless and Event-Driven Architectures
+- Retrieval-Augmented Generation and AI-powered Applications
 
 ## GitHub Contributions
 
 
 
----
+\<p align="center">
+&#x20; \<a href="[https://github.com/madhavg8686](https://github.com/madhavg8686)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-madhavg8686-181717?style=flat&logo=github](https://img.shields.io/badge/GitHub-madhavg8686-181717?style=flat\&logo=github)" alt="GitHub Profile" />
+&#x20; \</a>
+&#x20; \<a href="[https://madhavgportfolio.vercel.app/](https://madhavgportfolio.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-blue?style=flat](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat)" alt="Portfolio" />
+&#x20; \</a>
+\</p>
 
-## Connect
-
-- **GitHub:** [github.com/madhavg8686](https://github.com/madhavg8686)
-- **Portfolio:** [madhavgportfolio.vercel.app](https://madhavgportfolio.vercel.app/)
-
-\<p align="center">\<i>Build. Break. Debug. Understand. Repeat.\</i>\</p>
-
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake-dark.svg)" />   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg)" />   \<img alt="GitHub contribution grid snake animation" src="[https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg)" /> \</picture>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake-dark.svg)" />
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg)" />
+&#x20; \<img alt="GitHub contribution animation" src="[https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake.svg)" />
+\</picture>
