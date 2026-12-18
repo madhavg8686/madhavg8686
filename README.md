@@ -1,123 +1,102 @@
+Madhav G
 
-# Madhav G
+name: Madhav G
+role: Cloud & DevOps Engineer
+education: B.E. Computer Science | SVCE | 2027
+interests:
+  - Cloud Infrastructure
+  - DevOps & Automation
+  - Infrastructure as Code
+  - Cloud + AI / RAG
 
-**Cloud & DevOps Engineer | AWS | Terraform | Python**
+<p align="center">
+  <a href="https://github.com/madhavg8686">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Terraform+%7C+Python;Building+Reliable+Cloud+Systems;Exploring+Cloud+%2B+AI" />
+  </a>
+</p>---
 
-Computer Science and Engineering student focused on cloud infrastructure, DevOps automation, Infrastructure as Code, and AI-powered applications.
+"$ whoami"
 
-[GitHub](https://github.com/madhavg8686) | [Portfolio](https://madhavgportfolio.vercel.app/)
+Computer Science student graduating in 2027, focused on building reliable cloud infrastructure, automating deployments, and developing AI-powered applications.
 
----
+I work with AWS, Terraform, Python, and containerized environments, with an interest in infrastructure automation, distributed systems, and practical cloud engineering.
 
-## About Me
-
-- B.E. Computer Science and Engineering student at Sri Venkateswara College of Engineering (2023–2027).
-- Focused on cloud infrastructure, automation, and scalable systems.
-- Building projects with AWS, Terraform, Docker, and Python.
-- Exploring RAG, embeddings, and locally hosted LLM applications.
-- Practising Data Structures and Algorithms using Python.
-
-## Tech Stack
-
-### Cloud and Infrastructure
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-
-### DevOps and Automation
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HCL](https://img.shields.io/badge/HCL-5C4EE5?style=for-the-badge)
-
-### Data Science and Machine Learning
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-### Generative AI and RAG
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-4B5563?style=for-the-badge)
+- Building and automating cloud infrastructure using Terraform
+- Exploring serverless architectures, CI/CD, and deployment strategies
+- Developing local RAG applications and AI-powered tools
+- Learning through hands-on projects and open-source contributions
 
 ---
 
-## Certifications
+"$ tech-stack"
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,python,git,github,githubactions,mysql,vscode&theme=dark" />
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Infrastructure_as_Code-Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-RAG-412991?style=flat-square" />
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+</p>---
+
+"$ ls projects/"
+
+Project| Description| Stack
+"AWS SAA RAG Assistant" (https://github.com/madhavg8686/Doc_RAG)| Local AI assistant for AWS architecture study materials| Python, FAISS, Ollama
+"Route 53 Health Monitor" (https://github.com/madhavg8686/Doctor_for_Route_53)| Automated DNS health monitoring and alerting| AWS, CloudWatch, SNS
+Lambda Safe Deployment| Blue-green and canary deployment strategies| AWS Lambda, Terraform
+Terraform Remote Backend| Remote infrastructure state management| Terraform, AWS S3
+AWS Data Pipeline| Serverless ETL and data visualization workflow| AWS, Lambda, Glue
+
+---
+
+"$ cat certifications.txt"
 
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner
-- HashiCorp Certified: Terraform Associate
-- Google Cloud Computing Foundations – NPTEL
+- HashiCorp Certified Terraform Associate
 
 ---
 
-## Engineering Projects
+"$ git status"
 
-### Doctor for Route 53
+Currently exploring:
 
-A cloud monitoring and alerting project using Route 53 health checks, CloudWatch alarms, and SNS notifications to detect endpoint failures and notify stakeholders.
-
-**Technologies:** AWS Route 53, CloudWatch, SNS
-
-[View Repository](https://github.com/madhavg8686/Doctor_for_Route_53)
-
-### AWS Lambda Safe Deployment
-
-Explored controlled traffic shifting, Lambda versions and aliases, canary releases, and safer application deployments.
-
-**Technologies:** AWS Lambda, API Gateway
-
-### Terraform Remote Backend
-
-Configured remote Terraform state storage using Amazon S3 for infrastructure state management and repeatable deployments.
-
-**Technologies:** Terraform, AWS S3
-
-### Cloud Data Processing Pipeline
-
-Built a data processing workflow using S3, Lambda, and AWS Glue to process and store data for visualization and analysis.
-
-**Technologies:** AWS S3, Lambda, Glue, QuickSight
-
-### AWS SAA RAG Study Assistant
-
-Developed a document-based question-answering application that retrieves relevant content from AWS Solutions Architect study material and generates context-grounded responses using a locally running language model.
-
-**Technologies:** Python, FAISS, Embeddings, RAG, Ollama
-
-### Employee Attrition Prediction
-
-Built a machine learning classification model using the IBM HR Analytics dataset to explore employee attrition patterns.
-
-**Technologies:** Python, Pandas, Scikit-learn, Random Forest
+- Cloud-native architecture
+- Infrastructure automation
+- AI engineering and RAG
+- Distributed systems
+- Open-source contributions
+- Data structures and algorithms
 
 ---
 
-## Areas of Interest
+"$ github stats"
 
-- Cloud Architecture and Infrastructure Automation
-- DevOps and CI/CD
-- Infrastructure as Code
-- Kubernetes and Containerization
-- High Availability and Fault Tolerance
-- Cloud Monitoring and Observability
-- Serverless and Event-Driven Architectures
-- Retrieval-Augmented Generation
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=madhavg8686&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhavg8686&layout=compact&theme=github_dark&hide_border=true" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=madhavg8686&theme=github-dark-blue&hide_border=true" />
+</p>---
 
----
+"$ contribution_graph"
 
-## GitHub Contributions
+<p align="center">
+  <img src="https://raw.githubusercontent.com/madhavg8686/madhavg8686/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>---
 
-![GitHub Contributions](https://ghchart.xqsit94.in/madhavg8686)
+"$ connect"
 
-[GitHub Profile](https://github.com/madhavg8686) | [Portfolio](https://madhavgportfolio.vercel.app/)
+<p align="center">
+  <a href="https://github.com/madhavg8686">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://madhavg8686.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=madhavg8686&style=flat-square&color=58A6FF" alt="Profile Views" />
+</p><p align="center">
+  <i>Automate everything. Build reliably. Keep learning.</i>
+</p>
