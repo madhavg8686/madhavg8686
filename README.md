@@ -92,7 +92,7 @@ Currently exploring:
   <a href="https://github.com/madhavg8686">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://madhavg8686.github.io/Portfolio/">
+  <a href="https://madhavgportfolio.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p><p align="center">
