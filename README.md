@@ -43,10 +43,10 @@ I work with AWS, Terraform, Python, and containerized environments, with an inte
 
 Project| Description| Stack
 "AWS SAA RAG Assistant" (https://github.com/madhavg8686/Doc_RAG)| Local AI assistant for AWS architecture study materials| Python, FAISS, Ollama
-"Route 53 Health Monitor" (https://github.com/madhavg8686/Doctor_for_Route_53)| Automated DNS health monitoring and alerting| AWS, CloudWatch, SNS
-Lambda Safe Deployment| Blue-green and canary deployment strategies| AWS Lambda, Terraform
-Terraform Remote Backend| Remote infrastructure state management| Terraform, AWS S3
-AWS Data Pipeline| Serverless ETL and data visualization workflow| AWS, Lambda, Glue
+"Route 53 Health Monitor" (https://github.com/madhavg8686/Monitor_53)| Automated DNS health monitoring and alerting| AWS, CloudWatch, SNS
+"Lambda Safe Deployment" (https://github.com/madhavg8686/Lambda-Safe-Deployment-using-Blue-Green-and-Canary)| Blue-green and canary deployment strategies| AWS Lambda, Terraform
+"Terraform Remote Backend" (https://github.com/madhavg8686/Remote-backend-)| Remote infrastructure state management| Terraform, AWS S3
+"AWS Data Pipeline" (https://github.com/madhavg8686/Cloud-Projects)| Serverless ETL and data visualization workflow| AWS, Lambda, Glue
 
 ---
 
